@@ -1015,9 +1015,9 @@ Pilih akun premium terlebih dahulu
    KONTROL STOK PRIVAT
 ========================= */
 const stokPrivat = {
-    "50K":0,
-    "60K":0,
-    "64K":0,
+    "50K":1,
+    "60K":1,
+    "65K":1,
     "70K":0,
     "75K":0,
     "85K":1,
@@ -1094,7 +1094,7 @@ const produkAktif = {
 const tampilPrivat = {
     "50K":1,
     "60K":0,
-    "64K":1,
+    "65K":1,
     "70K":0,
     "75K":1,
     "85K":1,
@@ -1117,7 +1117,7 @@ const tampilPrivat = {
   const preOrderAktif = {
     "50K":"b",
     "60K":"t",
-    "64K":"b",
+    "65K":"b",
     "70K":"t",
     "75K":"t",
     "85K":"b",
@@ -1427,7 +1427,7 @@ Reseller
 </div>
 
         <h2>${({
-'XDA13':'48K',
+'XDA13':'49K',
 'XDA19':'52K',
 'XDA25':'55K',
 'XDA31':'59K',
@@ -1438,7 +1438,7 @@ Reseller
 'XDA76':'91K',
 'XDA64':'105K',
 'XDA88':'100K',
-'XLA14':'48K v1',
+'XLA14':'49K v1',
 'XLA20':'52k v1',
 'XLA26':'55K v1',
 'XLA32':'59K v1',
@@ -1479,7 +1479,7 @@ ${stok > 0 ? `
 <a
 href="javascript:void(0)"
 onclick="orderPaket('${({
-'XDA13':'48K',
+'XDA13':'49K',
 'XDA19':'52K',
 'XDA25':'55K',
 'XDA31':'59K',
@@ -1490,7 +1490,7 @@ onclick="orderPaket('${({
 'XDA76':'91K',
 'XDA64':'105K',
 'XDA88':'100K',
-'XLA14':'48K v1',
+'XLA14':'49K v1',
 'XLA20':'52k v1',
 'XLA26':'55K v1',
 'XLA32':'59K v1',
@@ -1530,7 +1530,7 @@ ${preOrderUmumAktif[nama] === "a" ? `
 <a
 href="javascript:void(0)"
 onclick="preOrderUmum('${({
-'XDA13':'48K',
+'XDA13':'49K',
 'XDA19':'52K',
 'XDA25':'55K',
 'XDA31':'59K',
@@ -1541,7 +1541,7 @@ onclick="preOrderUmum('${({
 'XDA76':'91K',
 'XDA64':'105K',
 'XDA88':'100K',
-'XLA14':'48K v1',
+'XLA14':'49K v1',
 'XLA20':'52k v1',
 'XLA26':'55K v1',
 'XLA32':'59K v1',
@@ -1568,7 +1568,7 @@ margin-top:6px;
 <a
 href="javascript:void(0)"
 onclick="preOrderUmum('${({
-'XDA13':'48K',
+'XDA13':'49K',
 'XDA19':'52K',
 'XDA25':'55K',
 'XDA31':'59K',
@@ -1579,7 +1579,7 @@ onclick="preOrderUmum('${({
 'XDA76':'91K',
 'XDA64':'105K',
 'XDA88':'100K',
-'XLA14':'48K v1',
+'XLA14':'49K v1',
 'XLA20':'52k v1',
 'XLA26':'55K v1',
 'XLA32':'59K v1',
@@ -1895,8 +1895,8 @@ Area3:"38-40GB",
 Area4:"48-50GB"
 },
 {
-nama:"64K",
-stok:stokPrivat["64K"],
+nama:"65K",
+stok:stokPrivat["65K"],
 Area1:"38GB",
 Area2:"40GB",
 Area3:"45GB",
@@ -2511,7 +2511,7 @@ try{
 const nomor = formatNomor(nomorInput);
 
 const res = await fetchWithRetry(
-`https://reseller.axiestore.com/sidompul?nomor=${encodeURIComponent(nomor)}`
+`https://akrab.axiestore.com/sidompul?nomor=${encodeURIComponent(nomor)}`
 );
 const info = res.data?.subs_info || {};
 const packageInfo = res.data?.package_info || {};
