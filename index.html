@@ -1047,7 +1047,7 @@ const produkAktif = {
  /*supermini*/
     XDA13:1,
     /*mini*/
-    XDA31:1,
+    XDA33:1,
     /*big*/
     XDA38:1,
   /*megabig*/
@@ -1080,13 +1080,15 @@ const produkAktif = {
     XLA65:1,
     
 
-    XDA19:1,
-    XDA25:1,
-    XDA47:1,
-    XDA55:1,
-    XDA63:1,
+    XDA18:1,
+    XDA23:1,
+    XDA28:1,
+    XDA43:1,
+    XDA48:1,
+    XDA58:1,
+    XDA68:1,
     XDA65:1,
-    XDA76:1,
+    XDA78:1,
 };
 /* =========================
    TAMPIL varian
@@ -1138,18 +1140,23 @@ const tampilPrivat = {
 const preOrderUmumAktif = {
   /*supermini*/
     XDA13:"b",
-    XDA19:"b",
-    XDA25:"b",
-    XDA31:"b",
+    XDA18:"b",
+    XDA23:"b",
+    XDA28:"b",
+    XDA33:"b",
     XDA38:"b",
-    XDA47:"b",
-    XDA55:"b",
-    XDA63:"b",
-    XDA76:"b",
+    XDA43:"b",
+    XDA48:"b",
+    XDA58:"b",
+    XDA68:"b",
+    XDA78:"b",
     XDA64:"b",
     XDA65:"b",
     XDA88:"b",
 
+
+
+    
     /*supermini*/
     XLA14:"b",
      /*supermini2*/
@@ -1219,25 +1226,31 @@ const paketData = {
     Area3:"20GB",
     Area4:"30GB"
   },
-    XDA19:{
-    Area1:"19GB",
-    Area2:"21GB",
-    Area3:"26GB",
-    Area4:"36GB"
+ XDA18:{
+    Area1:"18GB",
+    Area2:"20GB",
+    Area3:"25GB",
+    Area4:"35GB"
   },
   
-  XDA25:{
-    Area1:"25GB",
-    Area2:"27GB",
-    Area3:"32GB",
-    Area4:"42GB"
+ XDA23:{
+    Area1:"23GB",
+    Area2:"25GB",
+    Area3:"30GB",
+    Area4:"40GB"
+  },
+ XDA28:{
+    Area1:"28GB",
+    Area2:"30GB",
+    Area3:"35GB",
+    Area4:"45GB"
   },
   
-  XDA31:{
-    Area1:"31GB",
-    Area2:"33GB",
-    Area3:"38GB",
-    Area4:"48GB"
+  XDA33:{
+    Area1:"33GB",
+    Area2:"35GB",
+    Area3:"40GB",
+    Area4:"50GB"
   },
   
   XDA38:{
@@ -1246,37 +1259,37 @@ const paketData = {
     Area3:"45GB",
     Area4:"55GB"
   },
-  XDA47:{
-    Area1:"47GB",
-    Area2:"49GB",
-    Area3:"54GB",
-    Area4:"64GB"
+  XDA43:{
+    Area1:"43GB",
+    Area2:"45GB",
+    Area3:"50GB",
+    Area4:"60GB"
   },
-  XDA55:{
-    Area1:"55GB",
-    Area2:"57GB",
-    Area3:"61GB",
-    Area4:"71GB"
+  XDA48:{
+    Area1:"48GB",
+    Area2:"50GB",
+    Area3:"55GB",
+    Area4:"65GB"
   },
-  XDA63:{
-    Area1:"63GB",
-    Area2:"65GB",
-    Area3:"70GB",
-    Area4:"80GB"
+  XDA58:{
+    Area1:"58GB",
+    Area2:"60GB",
+    Area3:"65GB",
+    Area4:"70GB"
   },
-    XDA76:{
-    Area1:"76-78GB",
-    Area2:"78-80GB",
-    Area3:"83-85GB",
-    Area4:"93-95GB"
+  XDA68:{
+    Area1:"68GB",
+    Area2:"70GB",
+    Area3:"75GB",
+    Area4:"85GB"
+  },
+    XDA78:{
+    Area1:"78GB",
+    Area2:"80GB",
+    Area3:"85GB",
+    Area4:"95GB"
     },
   XDA64:{
-    Area1:"65GB",
-    Area2:"70GB",
-    Area3:"83GB",
-    Area4:"123GB"
-  },
-  XDA65:{
     Area1:"65GB",
     Area2:"70GB",
     Area3:"83GB",
@@ -1428,16 +1441,19 @@ Reseller
 
         <h2>${({
 'XDA13':'49K',
-'XDA19':'52K',
-'XDA25':'55K',
-'XDA31':'59K',
-'XDA38':'64K',
-'XDA47':'72K',
-'XDA55':'77K',
-'XDA63':'85K',
-'XDA76':'91K',
+'XDA18':'52K',
+'XDA23':'55K',
+'XDA28':'58K',
+'XDA33':'60K',
+'XDA38':'65K',
+'XDA43':'68K',
+'XDA48':'72K',
+'XDA58':'77K',
+'XDA68':'87K',
+'XDA78':'91K',
 'XDA64':'105K',
 'XDA88':'100K',
+            
 'XLA14':'49K v1',
 'XLA20':'52k v1',
 'XLA26':'55K v1',
@@ -1480,14 +1496,16 @@ ${stok > 0 ? `
 href="javascript:void(0)"
 onclick="orderPaket('${({
 'XDA13':'49K',
-'XDA19':'52K',
-'XDA25':'55K',
-'XDA31':'59K',
-'XDA38':'64K',
-'XDA47':'72K',
-'XDA55':'77K',
-'XDA63':'85K',
-'XDA76':'91K',
+'XDA18':'52K',
+'XDA23':'55K',
+'XDA28':'58K',
+'XDA33':'60K',
+'XDA38':'65K',
+'XDA43':'68K',
+'XDA48':'72K',
+'XDA58':'77K',
+'XDA68':'87K',
+'XDA78':'91K',
 'XDA64':'105K',
 'XDA88':'100K',
 'XLA14':'49K v1',
@@ -1531,14 +1549,16 @@ ${preOrderUmumAktif[nama] === "a" ? `
 href="javascript:void(0)"
 onclick="preOrderUmum('${({
 'XDA13':'49K',
-'XDA19':'52K',
-'XDA25':'55K',
-'XDA31':'59K',
-'XDA38':'64K',
-'XDA47':'72K',
-'XDA55':'77K',
-'XDA63':'85K',
-'XDA76':'91K',
+'XDA18':'52K',
+'XDA23':'55K',
+'XDA28':'58K',
+'XDA33':'60K',
+'XDA38':'65K',
+'XDA43':'68K',
+'XDA48':'72K',
+'XDA58':'77K',
+'XDA68':'87K',
+'XDA78':'91K',
 'XDA64':'105K',
 'XDA88':'100K',
 'XLA14':'49K v1',
@@ -1569,14 +1589,16 @@ margin-top:6px;
 href="javascript:void(0)"
 onclick="preOrderUmum('${({
 'XDA13':'49K',
-'XDA19':'52K',
-'XDA25':'55K',
-'XDA31':'59K',
-'XDA38':'64K',
-'XDA47':'72K',
-'XDA55':'77K',
-'XDA63':'85K',
-'XDA76':'91K',
+'XDA18':'52K',
+'XDA23':'55K',
+'XDA28':'58K',
+'XDA33':'60K',
+'XDA38':'65K',
+'XDA43':'68K',
+'XDA48':'72K',
+'XDA58':'77K',
+'XDA68':'87K',
+'XDA78':'91K',
 'XDA64':'105K',
 'XDA88':'100K',
 'XLA14':'49K v1',
